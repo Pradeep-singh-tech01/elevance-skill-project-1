@@ -8,6 +8,10 @@ const io = new Server(server);
 
 app.use(express.static('public'));
 
+app.get('/', (req, res) => {
+  res.send('VoIP Video App backend is healthy.');
+});
+
 io.on('connection', (socket) => {
     console.log('User connected:', socket.id);
 

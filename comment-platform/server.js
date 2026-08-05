@@ -5,6 +5,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/', (req, res) => {
+  res.send('Comment Platform backend is healthy.');
+});
+
 let comments = [];
 
 app.get('/api/comments', (req, res) => {

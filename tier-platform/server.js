@@ -6,6 +6,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/', (req, res) => {
+  res.send('Tier Platform backend is healthy.');
+});
+
 const razorpay = new Razorpay({
   key_id: 'rzp_test_YourKeyHere',     // Apni Test Key ID dalein
   key_secret: 'YourSecretKeyHere'    // Apni Test Secret Key dalein

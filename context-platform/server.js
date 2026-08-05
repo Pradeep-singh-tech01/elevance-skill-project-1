@@ -5,6 +5,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/', (req, res) => {
+  res.send('Context Platform backend is healthy.');
+});
+
 const southIndianStates = ["tamil nadu", "kerala", "karnataka", "andhra pradesh", "telangana"];
 
 app.post('/api/login', (req, res) => {

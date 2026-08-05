@@ -6,6 +6,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/', (req, res) => {
+  res.send('Video Platform backend is healthy.');
+});
+
 const razorpay = new Razorpay({
   key_id: 'rzp_test_YourKeyHere',     // Apni Test Key ID dalein
   key_secret: 'YourSecretKeyHere'    // Apni Test Secret Key dalein
@@ -86,6 +90,7 @@ app.post('/api/download', (req, res) => {
   res.json({ success: true, user });
 });
 
-app.listen(5000, () => {
-  console.log("Server running on port 5000");
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
