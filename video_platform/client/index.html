@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full-Stack Video Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h2>Video Hub (Full-Stack)</h2>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span id="userStatus" class="badge badge-free">LOADING...</span>
+        <button id="upgradeBtn" class="btn btn-upgrade" onclick="startPayment()" style="display:none;">Upgrade to Premium</button>
+      </div>
+    </header>
+
+    <h3 style="margin-bottom: 15px;">Available Videos</h3>
+    <div class="video-grid">
+      <div class="video-card">
+        <video controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+        <div class="video-info">
+          <div class="video-title">Sample Video 1 (Big Buck Bunny)</div>
+          <button class="btn btn-download" onclick="downloadVideo('Sample Video 1', 'https://www.w3schools.com/html/mov_bbb.mp4')">Download Video</button>
+        </div>
+      </div>
+      <div class="video-card">
+        <video controls src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
+        <div class="video-info">
+          <div class="video-title">Sample Video 2 (Flower Bloom)</div>
+          <button class="btn btn-download" onclick="downloadVideo('Sample Video 2', 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4')">Download Video</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <h2>User Profile - My Downloads</h2>
+      <div id="downloadsContainer" class="downloads-list">
+        <p class="empty-msg">Loading downloads...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

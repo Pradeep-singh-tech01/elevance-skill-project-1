@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiered Video Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h2>Tiered Video Access Portal</h2>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span id="userPlanBadge" class="badge badge-free">Loading...</span>
+      </div>
+    </header>
+
+    <!-- Video Player Section -->
+    <div class="video-container">
+      <video id="mainVideo" controls src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+      <div id="timerDisplay" class="timer-box">Watch Limit: Checking...</div>
+    </div>
+
+    <!-- Pricing / Upgrade Section -->
+    <h3 style="margin: 25px 0 15px;">Choose Your Plan</h3>
+    <div class="pricing-grid">
+      
+      <div class="card">
+        <h3>Bronze Plan</h3>
+        <p class="price">₹10</p>
+        <p class="desc">Allows 7 minutes of video watching time.</p>
+        <button class="btn" onclick="startUpgrade('Bronze', 10)">Upgrade to Bronze</button>
+      </div>
+
+      <div class="card">
+        <h3>Silver Plan</h3>
+        <p class="price">₹50</p>
+        <p class="desc">Allows 10 minutes of video watching time.</p>
+        <button class="btn" onclick="startUpgrade('Silver', 50)">Upgrade to Silver</button>
+      </div>
+
+      <div class="card">
+        <h3>Gold Plan</h3>
+        <p class="price">₹100</p>
+        <p class="desc">Provides unlimited video watching time.</p>
+        <button class="btn" onclick="startUpgrade('Gold', 100)">Upgrade to Gold</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

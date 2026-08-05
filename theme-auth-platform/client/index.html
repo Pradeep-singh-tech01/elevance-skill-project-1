@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Context-Aware Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Secure Login & Dynamic Portal</h2>
+    
+    <!-- Login Form -->
+    <div id="loginCard" class="card">
+      <h3>User Authentication</h3>
+      <div class="input-group">
+        <label>Email ID:</label>
+        <input type="email" id="emailInput" placeholder="user@example.com" value="user@example.com">
+      </div>
+      <div class="input-group">
+        <label>Mobile Number:</label>
+        <input type="text" id="mobileInput" placeholder="9876543210" value="9876543210">
+      </div>
+      <div class="input-group">
+        <label>State (e.g., Karnataka, Delhi):</label>
+        <input type="text" id="stateInput" placeholder="Enter your state">
+      </div>
+      <button class="btn" onclick="handleLogin()">Proceed to Login</button>
+    </div>
+
+    <!-- Dashboard Area (Hidden initially) -->
+    <div id="dashboardCard" class="card" style="display: none;">
+      <h3 id="welcomeMsg">Welcome! Dashboard Loaded</h3>
+      <p id="themeInfo" style="margin-top: 10px; font-size: 0.9rem;"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
