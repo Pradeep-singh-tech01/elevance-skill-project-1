@@ -1,6 +1,9 @@
 {
   "name": "voip-video-app",
   "version": "1.0.0",
+  "engines": {
+    "node": "18.x"
+  },
   "description": "VoIP and Screen Share Web App",
   "main": "server.js",
   "scripts": {
