@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safe Commenting Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Community Comment Section</h2>
+    
+    <!-- Comment Submission Box -->
+    <div class="comment-form">
+      <input type="text" id="cityNameInput" placeholder="Enter your city name (e.g., Bengaluru)" />
+      <textarea id="commentInput" placeholder="Write a comment in any language... (No special characters allowed)"></textarea>
+      <button class="btn" onclick="postComment()">Post Comment</button>
+    </div>
+
+    <!-- Target Language Translator Selector -->
+    <div class="translator-bar">
+      <label>Translate all comments to:</label>
+      <select id="targetLanguage" onchange="renderComments()">
+        <option value="none">-- Select Language --</option>
+        <option value="hi">Hindi (हिन्दी)</option>
+        <option value="es">Spanish (Español)</option>
+        <option value="fr">French (Français)</option>
+        <option value="de">German (Deutsch)</option>
+      </select>
+    </div>
+
+    <!-- Comments List Container -->
+    <div id="commentsList" class="comments-list">
+      <p class="empty-msg">No comments yet. Be the first to comment!</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

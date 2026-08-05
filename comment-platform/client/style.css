@@ -1,0 +1,107 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #0f172a; color: #f8fafc; padding: 30px 20px; }
+.container { max-width: 650px; margin: 0 auto; }
+
+h2 { margin-bottom: 20px; text-align: center; }
+
+.comment-form {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #334155;
+}
+
+.comment-form input, .comment-form textarea {
+  padding: 10px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.comment-form textarea { resize: vertical; height: 80px; }
+
+.btn {
+  padding: 10px;
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover { opacity: 0.9; }
+
+.translator-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e293b;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #334155;
+}
+
+.translator-bar select {
+  padding: 6px 10px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  outline: none;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comment-card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.comment-body {
+  font-size: 0.95rem;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: #38bdf8;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.action-btn:hover { text-decoration: underline; }
+
+.empty-msg {
+  color: #94a3b8;
+  font-style: italic;
+  text-align: center;
+}
