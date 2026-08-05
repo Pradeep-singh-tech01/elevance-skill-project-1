@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevance Project Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 32px; background: #f6f8fb; color: #1f2937; }
+    h1 { margin-bottom: 16px; }
+    p { max-width: 720px; line-height: 1.65; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { background: #ffffff; border-radius: 16px; padding: 20px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); border: 1px solid #e5e7eb; }
+    .card a { color: #2563eb; text-decoration: none; font-weight: 600; }
+    .card a:hover { text-decoration: underline; }
+    .footnote { margin-top: 32px; color: #475569; }
+  </style>
+</head>
+<body>
+  <h1>Elevance Project Dashboard</h1>
+  <p>Yeh page sabhi deployed services ke links dikhata hai. Har service ko Render par alag URL milega, aur jab repo Render se connected hoga toh in links se service open karein.</p>
+  <div class="cards">
+    <div class="card">
+      <h2>Comment Platform</h2>
+      <a href="https://comment-platform-backend.onrender.com">https://comment-platform-backend.onrender.com</a>
+      <p>API root: /api/comments</p>
+    </div>
+    <div class="card">
+      <h2>Context Platform</h2>
+      <a href="https://context-platform-backend.onrender.com">https://context-platform-backend.onrender.com</a>
+      <p>API root: /api/login</p>
+    </div>
+    <div class="card">
+      <h2>Theme Auth Platform</h2>
+      <a href="https://theme-auth-backend.onrender.com">https://theme-auth-backend.onrender.com</a>
+      <p>API root: /api/login</p>
+    </div>
+    <div class="card">
+      <h2>Tier Platform</h2>
+      <a href="https://tier-platform-backend.onrender.com">https://tier-platform-backend.onrender.com</a>
+      <p>API root: /api/user/:id</p>
+    </div>
+    <div class="card">
+      <h2>Video Platform</h2>
+      <a href="https://video-platform-backend.onrender.com">https://video-platform-backend.onrender.com</a>
+      <p>API root: /api/user/:id</p>
+    </div>
+    <div class="card">
+      <h2>VoIP App</h2>
+      <a href="https://voip-video-app.onrender.com">https://voip-video-app.onrender.com</a>
+      <p>Socket app root with WebRTC room support.</p>
+    </div>
+  </div>
+  <div class="footnote">
+    <p>Note: Render service URLs may vary if names are already taken. Agar koi URL kaam na kare, toh Render dashboard se exact service URL dekhein.</p>
+  </div>
+</body>
+</html>

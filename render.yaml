@@ -1,0 +1,62 @@
+services:
+  - type: web_service
+    name: comment-platform-backend
+    env: node
+    plan: free
+    branch: main
+    root: comment-platform
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web_service
+    name: context-platform-backend
+    env: node
+    plan: free
+    branch: main
+    root: context-platform
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web_service
+    name: theme-auth-backend
+    env: node
+    plan: free
+    branch: main
+    root: theme-auth-platform
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web_service
+    name: tier-platform-backend
+    env: node
+    plan: free
+    branch: main
+    root: tier-platform
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web_service
+    name: video-platform-backend
+    env: node
+    plan: free
+    branch: main
+    root: video_platform
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: web_service
+    name: voip-video-app
+    env: node
+    plan: free
+    branch: main
+    root: VoIPApp
+    buildCommand: npm install
+    startCommand: npm start
+
+  - type: static_site
+    name: elevance-dashboard
+    env: static
+    plan: free
+    branch: main
+    root: dashboard
+    publishPath: public
